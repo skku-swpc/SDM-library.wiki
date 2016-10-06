@@ -34,14 +34,16 @@
 |next_pos = predict_boundary(conf.in_file, pos, conf.chunk_size, &eof)|	Find the boundary of block in compressed stream by using prediction algorithm|
 |decompress_chunk(conf.in_file, pos, &err, &real_pos)|	Decompress a given chunk and calculate the real pos|
 
-Configuration parameters for SDM execution are defined in conf structure. chunk size specifies the amount of work dispatched to a decompressor process at a time in independently decompressible units (IDUs). The IDU of bzip2 is a compressed block; the IDU of gzip is a group of blocks beginning with a stored block; the IDU of H.264 is an IDR-frame group. 
-Parameter	Type	Default	Description
-process_num	int	4	Number of decompressor processes
-chunk_size	int	1	Chunk size in independently decompressible units
-commit_mode	enum	CENT	Commit mode: CENT (centralized), DIST (distributed)
-in_file	char*	Input file	Name of input file
-out_file	char*	Output file	Name of output file
+Configuration parameters for SDM execution are defined in conf structure. chunk size specifies the amount of work dispatched to a decompressor process at a time in independently decompressible units (IDUs). The IDU of bzip2 is a compressed block; the IDU of gzip is a group of blocks beginning with a stored block; the IDU of H.264 is an IDR-frame group.
 
+|Parameter|	Type|	Default|	Description|
+|---|---|---|---|
+|process_num|	int|	4|	Number of decompressor processes|
+|chunk_size|	int|	1|	Chunk size in independently decompressible units|
+|commit_mode|	enum|	CENT|	Commit mode: CENT (centralized), DIST (distributed)|
+|in_file |char*|	Input file|	Name of input file|
+|out_file|	char*|	Output file|	Name of output file
+|
 RETURN VALUES
 The predict_boundary function returns the starting position of the next chunk, which is sent to both decompressor stage (for decompression) and merger stage (for misspeculation detection). The merger process is responsible for misspeculation detection and recovery. It compares the predicted pos value received from the scanner process with the corresponding, non-speculative pos value received from a decompressor process.
 If a misspeculation is detected, all speculative scanner and de- compressor processes are squashed, and the rest of the program is sequentially executed. It is our design decision not to restart parallel execution since the prediction algorithms 
