@@ -11,7 +11,7 @@
 ### DESCRIPTION
 * The SDM API functions are classified into two categories. The first category includes functions already implemented by SDM to initiate and orchestrate pipeline execution. The second category defines interface functions that encapsulate algorithm-specific prediction and decompression codes and must be implemented by the programmer.
 
-**System Functions**
+* System Functions
 
 |Operation|Description|
 |---|---|
@@ -27,7 +27,7 @@
 |recover_misspec(real_pos)|	Handle recovery from mis-speculation|
 |insert_merge_list(output_buf, len, merge_list)| Insert decompressed chunk in linked list; the decompressed chunk is stored in merge list for each process (Distributed commit)|
 
-**User Functions**
+* User Functions
 
 |Operation|Description|
 |---|---|
