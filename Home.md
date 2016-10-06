@@ -52,7 +52,7 @@ If a misspeculation is detected, all speculative scanner and de- compressor proc
 ### AUTHORS
 Hakbeom Jang (<hakbeom@.skku.edu>) and Channoh Kim (<channoh@skku.edu>)
 Parallel Architecture and Programming Lab, Sungkyunkwan University
-* 
+* [LCTES '13] Hakbeom Jang, Channoh Kim, and Jae W. Lee, "practical speculative parallelization of variable-length decompression algorithms", 14th ACM SIGPLAN/SIGBED International Conference on L nguages, Compilers, and Tools for Embedded Systems (LCTES), Seattle, Washington, June 2013. (Also appeared in ACM SIGPLAN Notices, 48(5), May 2013.)
 
 
 
