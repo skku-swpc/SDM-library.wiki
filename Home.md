@@ -15,7 +15,7 @@
 
 |Operation|Description|
 |---|---|
-|init(conf)|	|Read file size and create queue. If the commit mode is DIST, allocate some buffer|
+|init(conf)| Read file size and create queue. If the commit mode is DIST, allocate some buffer|
 
 :destroy(conf)	Destroy the created queue and buffers
 create_process(function, &pid, arg)	Create a new process with process id that will execute the function with arg
