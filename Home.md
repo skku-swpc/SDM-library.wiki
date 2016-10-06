@@ -9,7 +9,7 @@
 * `conf.decompress = bzip2_do_work;`
 
 ### DESCRIPTION
-* The SDM API functions are classified into two categories. The first category includes functions already implemented by SDM to initiate and orchestrate pipeline execution. The second category defines interface functions that encapsulate algorithm-specific prediction and decompression codes and must be implemented by the programmer.
+The SDM API functions are classified into two categories. The first category includes functions already implemented by SDM to initiate and orchestrate pipeline execution. The second category defines interface functions that encapsulate algorithm-specific prediction and decompression codes and must be implemented by the programmer.
 
 * System Functions
 
@@ -50,7 +50,7 @@ The **predict_boundary** function returns the starting position of the next chun
 If a misspeculation is detected, all speculative scanner and de- compressor processes are squashed, and the rest of the program is sequentially executed. It is our design decision not to restart parallel execution since the prediction algorithms 
 
 ### AUTHORS
-Hakbeom Jang <hakbeom@.skku.edu> and Channoh Kim <channoh@skku.edu> 
+Hakbeom Jang [<hakbeom@.skku.edu>] and Channoh Kim <channoh@skku.edu> 
 Parallel Architecture and Programming Lab, Sungkyunkwan University
 
 ### ACKNOWLEDGMENT
