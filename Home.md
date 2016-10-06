@@ -11,10 +11,10 @@
 **DESCRIPTION**
 * The SDM API functions are classified into two categories. The first category includes functions already implemented by SDM to initiate and orchestrate pipeline execution. The second category defines interface functions that encapsulate algorithm-specific prediction and decompression codes and must be implemented by the programmer.
 
+**System Functions**
 |Operation|Description|
-|System Functions|
 |---|---|
-init(conf)	Read file size and create queue. If the commit mode is DIST, allocate some buffer
+|init(conf)|	|Read file size and create queue. If the commit mode is DIST, allocate some buffer|
 destroy(conf)	Destroy the created queue and buffers
 create_process(function, &pid, arg)	Create a new process with process id that will execute the function with arg
 join_process(conf)	Wait for worker processes with the configured number of processes
