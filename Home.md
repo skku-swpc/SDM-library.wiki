@@ -1,6 +1,6 @@
 **NAME**
-# SDM library - the SDM presents novel algorithms to efficiently predict block boundaries and a runtime system that   enables efficient block-level parallel decompression. The SDM execution model features speculative pipelining with three stages: Scanner, Decompressor, and Merger.
-SDM_bzip2 – parallel decompressor using SDM
+* SDM library - the SDM presents novel algorithms to efficiently predict block boundaries and a runtime system that   enables efficient block-level parallel decompression. The SDM execution model features speculative pipelining with three stages: Scanner, Decompressor, and Merger.
+* SDM_bzip2 – parallel decompressor using SDM
 
 SYNOPSIS
 	#include <papl.h>
