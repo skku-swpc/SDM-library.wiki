@@ -3,7 +3,7 @@
 * **SDM_bzip2** – parallel decompressor using SDM
 
 **SYNOPSIS**
-* #include <papl.h>
+* `#include <papl.h>`
 * struct PAPL conf;
 * conf.scan = bzip2_scan;
 * conf.decompress = bzip2_do_work;
