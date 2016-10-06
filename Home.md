@@ -12,7 +12,6 @@
 * The SDM API functions are classified into two categories. The first category includes functions already implemented by SDM to initiate and orchestrate pipeline execution. The second category defines interface functions that encapsulate algorithm-specific prediction and decompression codes and must be implemented by the programmer.
 
 |Operation|Description
-|---|---|
 |System Functions|
 |---|---|
 init(conf)	Read file size and create queue. If the commit mode is DIST, allocate some buffer
