@@ -11,8 +11,7 @@
 **DESCRIPTION**
 * The SDM API functions are classified into two categories. The first category includes functions already implemented by SDM to initiate and orchestrate pipeline execution. The second category defines interface functions that encapsulate algorithm-specific prediction and decompression codes and must be implemented by the programmer.
 
-### System Functions
-
+* System Functions
 |Operation|Description|
 |---|---|
 |init(conf)| Read file size and create queue. If the commit mode is DIST, allocate some buffer|
@@ -23,12 +22,15 @@
 |consume (src, &val, sizeof(val))|	Dequeue val from src|
 |scan(conf)|	Execute scan process; Forward a speculative block boundary to targeted processes|
 |decompress(decomp_pid)|	Execute decompress process; compute the compressed data with speculative boundary|
-merge(conf)	Execute merge process; write a decompressed data in output stream (Centralized commit)
-recover_misspec(real_pos)	Handle recovery from mis-speculation
-insert_merge_list(output_buf, len, merge_list)	Insert decompressed chunk in linked list; the decompressed chunk is stored in merge list for each process (Distributed commit)
-User Functions
-next_pos = predict_boundary(conf.in_file, pos, conf.chunk_size, &eof)	Find the boundary of block in compressed stream by using prediction algorithm
-decompress_chunk(conf.in_file, pos, &err, &real_pos)	Decompress a given chunk and calculate the real pos
+|merge(conf)|	Execute merge process; write a decompressed data in output stream (Centralized commit)|
+|recover_misspec(real_pos)|	Handle recovery from mis-speculation|
+|insert_merge_list(output_buf, len, merge_list)|	Insert decompressed chunk in linked list; the decompressed chunk is stored in merge list for each process (Distributed commit)|
+
+* User Functions
+|Operation|Description|
+|---|---|
+|next_pos = predict_boundary(conf.in_file, pos, conf.chunk_size, &eof)|	Find the boundary of block in compressed stream by using prediction algorithm|
+|decompress_chunk(conf.in_file, pos, &err, &real_pos)|	Decompress a given chunk and calculate the real pos|
 
 Configuration parameters for SDM execution are defined in conf structure. chunk size specifies the amount of work dispatched to a decompressor process at a time in independently decompressible units (IDUs). The IDU of bzip2 is a compressed block; the IDU of gzip is a group of blocks beginning with a stored block; the IDU of H.264 is an IDR-frame group. 
 Parameter	Type	Default	Description
