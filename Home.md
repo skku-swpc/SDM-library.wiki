@@ -4,12 +4,12 @@
 
 **SYNOPSIS**
 * `#include <papl.h>`
-* struct PAPL conf;
-* conf.scan = bzip2_scan;
-* conf.decompress = bzip2_do_work;
+* `struct PAPL conf;`
+* `conf.scan = bzip2_scan;`
+* `conf.decompress = bzip2_do_work;`
 
-DESCRIPTION
-The SDM API functions are classified into two categories. The first category includes functions already implemented by SDM to initiate and orchestrate pipeline execution. The second category defines interface functions that encapsulate algorithm-specific prediction and decompression codes and must be implemented by the programmer.
+**DESCRIPTION**
+* The SDM API functions are classified into two categories. The first category includes functions already implemented by SDM to initiate and orchestrate pipeline execution. The second category defines interface functions that encapsulate algorithm-specific prediction and decompression codes and must be implemented by the programmer.
 Operation	Description
 System Functions
 init(conf)	Read file size and create queue. If the commit mode is DIST, allocate some buffer
