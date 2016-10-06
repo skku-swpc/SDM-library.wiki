@@ -50,8 +50,12 @@ The **predict_boundary** function returns the starting position of the next chun
 If a misspeculation is detected, all speculative scanner and de- compressor processes are squashed, and the rest of the program is sequentially executed. It is our design decision not to restart parallel execution since the prediction algorithms 
 
 ### AUTHORS
-Hakbeom Jang [<hakbeom@.skku.edu>] and Channoh Kim <channoh@skku.edu> 
+Hakbeom Jang (<hakbeom@.skku.edu>) and Channoh Kim (<channoh@skku.edu>)
+
 Parallel Architecture and Programming Lab, Sungkyunkwan University
+
+
 
 ### ACKNOWLEDGMENT
 The development of this package was supported by the IT R&D program of MKE/KEIT (No. 10041244, SmartTV 2.0 Software Platform).
+
