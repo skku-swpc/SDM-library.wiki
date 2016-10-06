@@ -16,15 +16,7 @@
 |---|---|
 |init(conf)| Read file size and create queue. If the commit mode is DIST, allocate some buffer|
 |destroy(conf)|	Destroy the created queue and buffers|
-|create_process(function, &pid, arg)|	Create a new process with process id that will execute the function with arg|
-|join_process(conf)|	Wait for worker processes with the configured number of processes|
-|produce(dst, &val, sizeof(val))|	Enqueue val into software queue to send to dst|
-|consume (src, &val, sizeof(val))|	Dequeue val from src|
-|scan(conf)|	Execute scan process; Forward a speculative block boundary to targeted processes|
-|decompress(decomp_pid) |	Execute decompress process; compute the compressed data with speculative boundary|
-|merge(conf)|	Execute merge process; write a decompressed data in output stream (Centralized commit)|
-|recover_misspec(real_pos)|	Handle recovery from mis-speculation|
-|insert_merge_list(output_buf, len, merge_list)| Insert decompressed chunk in linked list; the decompressed chunk is stored in merge list for each process (Distributed commit)|
+
 
 **User Functions**
 |Operation|Description|
