@@ -51,8 +51,8 @@ If a misspeculation is detected, all speculative scanner and de- compressor proc
 
 ### AUTHORS
 Hakbeom Jang (<hakbeom@.skku.edu>) and Channoh Kim (<channoh@skku.edu>)
-
 Parallel Architecture and Programming Lab, Sungkyunkwan University
+* 
 
 
 
