@@ -46,10 +46,9 @@ Configuration parameters for SDM execution are defined in conf structure. **chun
 
 ### RETURN VALUES
 
-* next_pos = predict_boundary(conf.in_file, pos, conf.chunk_size, &eof)
+next_pos = predict_boundary(conf.in_file, pos, conf.chunk_size, &eof)
 
-The **predict_boundary** function returns the starting position of the next chunk, which is sent to both decompressor stage (for decompression) and merger stage (for misspeculation detection). The merger process is responsible for misspeculation detection and recovery. It compares the predicted **pos** (**next_pos**) value received from the scanner process with the corresponding, non-speculative **pos** value received from a decompressor process.
-
+* The **predict_boundary** function returns the starting position of the next chunk, which is sent to both decompressor stage (for decompression) and merger stage (for misspeculation detection). The merger process is responsible for misspeculation detection and recovery. It compares the predicted **pos** (**next_pos**) value received from the scanner process with the corresponding, non-speculative **pos** value received from a decompressor process.
 If a misspeculation is detected, all speculative scanner and de- compressor processes are squashed, and the rest of the program is sequentially executed. It is our design decision not to restart parallel execution since the prediction algorithms 
 
 ### AUTHORS
