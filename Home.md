@@ -54,7 +54,7 @@ Configuration parameters for SDM execution are defined in conf structure. **chun
 
 ### AUTHORS
 Hakbeom Jang (<hakbeom@.skku.edu>), Channoh Kim (<channoh@skku.edu>) and Jae W. Lee (<jaewlee@snu.ac.kr>)
-* [LCTES '13] Hakbeom Jang, Channoh Kim, and Jae W. Lee, "[practical speculative parallelization of variable-length decompression algorithms]" (http://dl.acm.org/citation.cfm?id=2465557), 14th ACM SIGPLAN/SIGBED International Conference on L nguages, Compilers, and Tools for Embedded Systems (LCTES), Seattle, Washington, June 2013. (Also appeared in ACM SIGPLAN Notices, 48(5), May 2013.)
+* [LCTES '13] Hakbeom Jang, Channoh Kim, and Jae W. Lee, "[practical speculative parallelization of variable-length decompression algorithms](http://dl.acm.org/citation.cfm?id=2465557)", 14th ACM SIGPLAN/SIGBED International Conference on L nguages, Compilers, and Tools for Embedded Systems (LCTES), Seattle, Washington, June 2013. (Also appeared in ACM SIGPLAN Notices, 48(5), May 2013.)
 
 Architecture and Code Optimization Lab, Seoul National University
 
