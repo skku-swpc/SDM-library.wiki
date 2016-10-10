@@ -35,4 +35,8 @@ The following benchmark was performed using Samsung Exynos 4412 quad-core platfo
 
 ## **Documentation**
 
-SDM_API 
+* [SDM API documentation](https://github.com/skku-swpc/SDM_bzip2/blob/master/SDM-API.docx)
+
+## **Contact**
+
+* Hakbeom Jang  
