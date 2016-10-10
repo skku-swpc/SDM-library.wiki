@@ -9,7 +9,9 @@ Click to download the latest version.
 # **Building, configuaring and Running this program**
 
 **Build**
+
 $ cd SDM_bzip2/
+
 $ make
 
 Configuration parameters for SDM execution are defined in papl.conf file.
