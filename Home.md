@@ -1,36 +1,39 @@
-# **SDM_bzip2**
+## **SDM_bzip2**
 
-SDM_bzip2 is a parallel implementation of the bzip2 decompressor that uses pattern matching based prediction (called magic header: 0x314159265359)  algorithm and achieves speedups of 2.50x and 8.53× on 4-core and 36-core embedded platforms, respectively. 
+SDM_bzip2 is a parallel implementation of the bzip2 decompressor that uses pattern matching based prediction (called magic header: 0x314159265359)  algorithm and achieves speedups of **2.50x** and **8.53×** on 4-core and 36-core embedded platforms, respectively. 
 
-# **Download**
+## **Download**
 
 Click to download the latest version.
 
-# **Building, configuaring and Running this program**
+## **Building, configuaring and Running this program**
 
-**Build**
+* ### **Build**
 
-$ cd SDM_bzip2/
+	$ cd SDM_bzip2/
 
-$ make
+	$ make
 
-Configuration parameters for SDM execution are defined in papl.conf file.
+* ### Configuration parameters for SDM execution are defined in papl.conf file.
 
-$ vim papl.conf
+	$ vim papl.conf
 
-examples
-num_process 4   // Number of decompressor processes
-chunk_size 1    // Chunk size in independently decompressible units
-merge_method 0  // Commit mode: 0 = CENT (centralized), 1 = DIST (distributed)
+	num_process 4   // Number of decompressor processes
+	
+	chunk_size 1    // Chunk size in independently decompressible units
+	
+	merge_method 0  // Commit mode: 0 = CENT (centralized), 1 = DIST (distributed)
 
-**Run**
+* ### **Run**
 
-$ ./bzip2 -d <target>.bz2
+	$ ./bzip2 -d <target>.bz2
 
-**Benchmark results **
+## **Benchmark results**
+The following benchmark was performed using Samsung Exynos 4412 quad-core platform (representing “fat” cores) and Tilera TILE-Gx8036 36-core platform (representing “thin” manycores). Three inputs taken from public domains are used for each program (Firefox 1.7.13, Linux kernel 3.6.1 and SPEC2000 ref input).
+
+__
 
 
-
-**Documentation**
+## **Documentation**
 
 SDM_API 
