@@ -8,7 +8,7 @@ Copy the libsdm.so.1.0.1 to your target_app directory
 
 	$ cd libsdm/
 
-	$ cp libsdm.so.1.0.1 your_program/
+	$ cp libsdm.so.1.0.1 target_app/
 
 	$ export LD_LIBRARY_PATH=`echo $LD_LIBRARY_PATH`:`pwd`
 
