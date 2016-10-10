@@ -1,4 +1,4 @@
-**SDM_bzip2**
+# **SDM_bzip2**
 
 SDM_bzip2 is a parallel implementation of the bzip2 decompressor that uses pattern matching based prediction (called magic header: 0x314159265359)  algorithm and achieves speedups of 2.50x and 8.53× on 4-core and 36-core embedded platforms, respectively. 
 
