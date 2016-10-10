@@ -39,4 +39,4 @@ The following benchmark was performed using Samsung Exynos 4412 quad-core platfo
 
 ## **Contact**
 
-* Hakbeom Jang  
+* Hakbeom Jang (<hakbeom@.skku.edu>)
