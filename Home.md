@@ -25,7 +25,7 @@ SDM_bzip2 is a parallel implementation of the bzip2 decompressor that uses patte
 
 * #### **Build**
 
-	$ cd SDM_bzip2/
+	$ cd bzip2/
 
 	$ make
 
