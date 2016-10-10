@@ -6,6 +6,10 @@ The SDM presents novel algorithms to efficiently predict block boundaries and a 
 
 Copy the libsdm.so.1.0.1 to your target_app directory
 
+	$ cd libsdm/
+
+	$ cp libsdm.so.1.0.1 your_program/
+
 	$ export LD_LIBRARY_PATH=`echo $LD_LIBRARY_PATH`:`pwd`
 
 	$ ln -s libsdm.so.1.0.1 libsdm.so.1
